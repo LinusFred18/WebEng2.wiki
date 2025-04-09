@@ -1,5 +1,3 @@
-# Web Engineering 2 - Location Based Service Projekt
-
 Mitglieder: Eduard, Mathias, David, Hannes, Julia, Linus
 
 

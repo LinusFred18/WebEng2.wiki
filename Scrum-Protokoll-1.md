@@ -1,7 +1,7 @@
 Datum: 13.04.2025
 
 Agenda:
--	Jira?  Backlog, User Stories
+-	Jira? Backlog, User Stories
 	-> Github Tickets
 
 -	Framework7?

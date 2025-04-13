@@ -8,20 +8,20 @@ Agenda:
 	->ja
 
 -	Sprintlänge 2 Wochen?
-	Wöchentlich (kann auch ausfallen)
+->	Wöchentlich (kann auch ausfallen)
 
 -	Gruppeneinteilung (flexibel)
-	Abhängig von user stories/ issues
+->	Abhängig von user stories/ issues
 
 -	Anforderungen, Ziel
-	Eigene GPS Position oder auch verschiebbar  zweiten Punkt setzten (händisch)  Route Luftlinie oder Straße?  Leaflet
-	Ablauf: Geo-Koordinaten  Reverse Geo Coding mit Nominatim  Wikipedia Query  ersten Eintrag anzeigen (JSON Objekt  destructuring  auf Objekt Infos zugreifen)
+->	Eigene GPS Position oder auch verschiebbar  zweiten Punkt setzten (händisch)  Route Luftlinie oder Straße?  Leaflet
+->	Ablauf: Geo-Koordinaten  Reverse Geo Coding mit Nominatim  Wikipedia Query  ersten Eintrag anzeigen (JSON Objekt  destructuring  auf Objekt Infos zugreifen)
 
 -	Code Konventionen
-	Alles auf Englisch (auch Kommentare), lower CamelCase für Variablen und Funktionen, für Klassen upper CamelCase  siehe Style Guide https://basarat.gitbook.io/typescript/styleguide 
+->	Alles auf Englisch (auch Kommentare), lower CamelCase für Variablen und Funktionen, für Klassen upper CamelCase  siehe Style Guide https://basarat.gitbook.io/typescript/styleguide 
 
 -	Branches 
-	Main, dev, pro user story
+->	main, dev, pro user story
 
 User Storys:
 -	GPS Koordinaten abrufen

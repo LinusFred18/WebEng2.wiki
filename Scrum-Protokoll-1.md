@@ -1,26 +1,26 @@
 Datum: 13.04.2025
 
 Agenda:
--	Jira? Backlog, User Stories
+-	Jira? Backlog, User Stories<br>
 	-> Github Tickets
 
--	Framework7?
+-	Framework7?<br>
 	->ja
 
--	Sprintlänge 2 Wochen?
+-	Sprintlänge 2 Wochen?<br>
 ->	Wöchentlich (kann auch ausfallen)
 
--	Gruppeneinteilung (flexibel)
+-	Gruppeneinteilung (flexibel)<br>
 ->	Abhängig von user stories/ issues
 
--	Anforderungen, Ziel
-->	Eigene GPS Position oder auch verschiebbar -> zweiten Punkt setzten (händisch) -> Route Luftlinie oder Straße?  Leaflet
-->	Ablauf: Geo-Koordinaten  Reverse Geo Coding mit Nominatim -> Wikipedia Query -> ersten Eintrag anzeigen (JSON Objekt -> destructuring -> auf Objekt Infos zugreifen)
+-	Anforderungen, Ziel <br>
+->	Eigene GPS Position oder auch verschiebbar -> zweiten Punkt setzten (händisch) -> Route Luftlinie oder Straße? -> Leaflet
+->	Ablauf: Geo-Koordinaten -> Reverse Geo Coding mit Nominatim -> Wikipedia Query -> ersten Eintrag anzeigen (JSON Objekt -> destructuring -> auf Objekt Infos zugreifen)
 
--	Code Konventionen
+-	Code Konventionen<br>
 ->	Alles auf Englisch (auch Kommentare), lower CamelCase für Variablen und Funktionen, für Klassen upper CamelCase -> siehe Style Guide https://basarat.gitbook.io/typescript/styleguide 
 
--	Branches 
+-	Branches <br>
 ->	main, dev, pro user story
 
 User Storys:

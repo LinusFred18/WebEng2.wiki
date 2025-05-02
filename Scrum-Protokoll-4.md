@@ -6,6 +6,8 @@ Agenda:
    - Button kann von Koordinaten-Sicht zu Routen-Sicht wechseln -> Distanzinfo fehlt noch
    - Abfangen von Fehlern bezüglich GPS-Koordinaten als duplicate geschlossen (Marker werden schon mit default Koordinaten initialisiert)
    - Wikipedia Panel funktioniert auch mit Maus
+   - beide Marker sind sofort auf der Map sichtbar
+   - Zielmarker ist rot
 
 - Neue Issues:
    - Buttons und Panel Layout vereinen (Edi, Hannes, Julia)
